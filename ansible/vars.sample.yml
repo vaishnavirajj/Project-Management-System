@@ -1,0 +1,11 @@
+mongodb_uri: "mongodb+srv://user:pass@cluster.mongodb.net/taskmanagement"
+access_token_secret: "replace_with_access_secret"
+refresh_token_secret: "replace_with_refresh_secret"
+access_token_expiry: "15m"
+refresh_token_expiry: "7d"
+mailtrap_host: "smtp.mailtrap.io"
+mailtrap_port: "2525"
+mailtrap_user: "replace_with_mailtrap_user"
+mailtrap_pass: "replace_with_mailtrap_pass"
+forgot_password_redirect_url: "http://<SERVER_IP>/reset-password"
+
